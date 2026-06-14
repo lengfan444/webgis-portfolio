@@ -1,0 +1,62 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "name": "五一广场", "category": "landmark" },
+      "geometry": { "type": "Point", "coordinates": [112.9709, 28.1941] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "橘子洲", "category": "scenic" },
+      "geometry": { "type": "Point", "coordinates": [112.9615, 28.1835] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "岳麓山", "category": "scenic" },
+      "geometry": { "type": "Point", "coordinates": [112.9379, 28.1802] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "长沙站", "category": "transit" },
+      "geometry": { "type": "Point", "coordinates": [112.9996, 28.1956] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "湖南省博物馆", "category": "museum" },
+      "geometry": { "type": "Point", "coordinates": [112.9900, 28.2145] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "芙蓉广场", "category": "landmark" },
+      "geometry": { "type": "Point", "coordinates": [112.9820, 28.1930] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "湘江", "category": "river" },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [112.9400, 28.2500],
+          [112.9500, 28.2200],
+          [112.9615, 28.1835],
+          [112.9700, 28.1500]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "五一商圈范围", "category": "area" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [112.9600, 28.1880],
+          [112.9800, 28.1880],
+          [112.9800, 28.2000],
+          [112.9600, 28.2000],
+          [112.9600, 28.1880]
+        ]]
+      }
+    }
+  ]
+}

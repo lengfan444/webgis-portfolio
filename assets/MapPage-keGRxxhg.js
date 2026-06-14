@@ -1,0 +1,1 @@
+import{m as e,n as t,s as n}from"./index-CcvOcWIQ.js";import{t as r}from"./GaodeMap-Bc6a-uX5.js";var i={__name:`MapPage`,setup(i){let a=t();function o(e){a.setCoord(e)}function s(e){a.setZoom(e)}return(t,i)=>(e(),n(r,{"onUpdate:coord":o,"onUpdate:zoom":s}))}};export{i as default};
